@@ -9,8 +9,7 @@ module Rfcxml
       attribute :derived_anchor, :string
       attribute :target, :string
       attribute :quote_title, :string,
-                values: %w[true false],
-                default: -> { "true" }
+                values: %w[true false]
       attribute :stream, :string
       attribute :front, Front
       attribute :annotation, Annotation, collection: true
