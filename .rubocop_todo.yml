@@ -63,10 +63,11 @@ Performance/CollectionLiteralInLoop:
   Exclude:
     - 'scripts/roundtrip_test.rb'
 
-# Offense count: 1
+# Offense count: 2
 # Configuration parameters: IgnoredMetadata.
 RSpec/DescribeClass:
   Exclude:
+    - 'spec/ractor_conformance_spec.rb'
     - 'spec/v3/document_creation_spec.rb'
 
 # Offense count: 22
