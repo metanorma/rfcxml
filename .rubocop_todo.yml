@@ -79,7 +79,7 @@ RSpec/ExampleLength:
 RSpec/MultipleExpectations:
   Max: 9
 
-# Offense count: 6
+# Offense count: 7
 # Configuration parameters: CustomTransform, IgnoreMethods, IgnoreMetadata, InflectorPath, EnforcedInflector.
 # SupportedInflectors: default, active_support
 RSpec/SpecFilePathFormat:
@@ -88,6 +88,7 @@ RSpec/SpecFilePathFormat:
     - 'spec/v3/cref_spec.rb'
     - 'spec/v3/rfc_pi_spec.rb'
     - 'spec/v3/rfc_spec.rb'
+    - 'spec/v3/reference_spec.rb'
     - 'spec/v3/section_spec.rb'
     - 'spec/v3/td_spec.rb'
 
